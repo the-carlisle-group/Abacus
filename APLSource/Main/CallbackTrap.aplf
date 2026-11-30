@@ -1,0 +1,9 @@
+ CallbackTrap←{
+     ⍝ ⍵ ←→ Application
+     ⍝ This could be called once on startup
+     (~⍵.Trap)∧~⍵.Runtime:0⍴⎕TRAP
+     (
+         567 'N'
+         0 'E' '#.Abacus.Main.CollectErrorData 0'
+     )
+ }

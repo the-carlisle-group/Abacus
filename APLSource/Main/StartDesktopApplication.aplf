@@ -4,5 +4,7 @@
      ⍺←NewApplication''
      d←⍺{0=⍵:⍺(⍎⍺.OnBuild)0 ⋄ ⍵}⍵
      d.Caption←⍺.Name
-     d⊣⍺ NewForm d
+     _←⍺ NewForm d
+     ⍺.Dequeue∨⍺.Runtime:⎕DQ'.'
+     d
  }

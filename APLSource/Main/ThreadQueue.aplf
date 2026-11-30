@@ -5,7 +5,7 @@
      c←⊃r
      _←LogBrowserEvent c
      _←RecordBrowserEvent c
-     _←(⍎c.CurrentTarget⍎'On',c.Event)c
+     _←ExecuteCallBack c
      _←PutDoneToken c
      ⍺ ∇ ⍵
  }

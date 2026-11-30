@@ -14,6 +14,7 @@
      i←s NewItem'Open' 'Ctrl+O' 'OnFileOpen'
      i←s NewItem'Save' 'Ctrl+S' 'OnFileSave'
      i←s NewItem'Save As...' 'Ctrl+A' 'OnFileSaveAs'
+     i←s NewItem'Generate Error' '' 'OnGeneratedError'
      s←m NewMenu⊂'Edit'
      i←s NewItem'Cut' 'Ctrl+X' 'OnCut'
      i←s NewItem'Copy' 'Ctrl+C' 'OnCopy'

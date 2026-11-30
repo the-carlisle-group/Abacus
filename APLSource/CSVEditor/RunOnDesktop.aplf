@@ -1,9 +1,12 @@
  RunOnDesktop←{
-     ⍝ ← ←→  Document
+     ⍝ ⍺ ←→ Dequeue flag
+     ⍝ ← ←→ Document
+     ⍺←0 0
      _←##.Main.Init 0
      ⎕THIS.A←##.Main
      ⎕THIS.API←##.API
      _←A.Init 0
      a←CreateApplication 0
+     a.(Trap Dequeue)←⍺
      a A.StartDesktopApplication 0
  }

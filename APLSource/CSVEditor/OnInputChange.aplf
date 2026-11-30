@@ -1,4 +1,6 @@
  OnInputChange←{
      ⍝ ⎕←'OnInputChange: ',⍕⍵.Value
+     ⎕←'Error in OnInputChange'
+     2+NoSuchName
      0
  }

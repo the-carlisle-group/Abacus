@@ -1,7 +1,8 @@
  Close←{
      ⍝ ⍺ ←→ Document
      ⍺←⍵
-     _←⍺.Client.Close
      _←CloseApp ⍺.Client
+     _←2 ⎕NQ ⍺.Client'Close'
+     _←⍺.⎕EX'Client'
      0
  }

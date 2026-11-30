@@ -11,6 +11,6 @@
      e.Component←a
      e.Document←d
      _←f LogAbacusEvent e
-     0=≢f:1⊣CloseApp h
+     0=≢f:0⊣Close d
      0⊣(⍎f)&e
  }

@@ -1,0 +1,6 @@
+ ShowCallbackError←{
+     d←⍵.Document
+     ⎕←⎕JSON LastError
+     _←d Alert'Error!'
+     0
+ }

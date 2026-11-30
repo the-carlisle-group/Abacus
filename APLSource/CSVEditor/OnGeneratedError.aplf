@@ -1,0 +1,3 @@
+ OnGeneratedError←{
+     2+NoSuchName
+ }

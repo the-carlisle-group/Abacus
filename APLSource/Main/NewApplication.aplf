@@ -7,6 +7,9 @@
      a.OnBuild←''
      a.OnStart←''
      a.OnBeforeClose←''
+     a.Trap←0
+     a.Dequeue←0
+     a.Runtime←⎕SYSTEM.Executable.Runtime
      a.HTMLRendererProperties←DefaultHRProperties 0
      a
  }
