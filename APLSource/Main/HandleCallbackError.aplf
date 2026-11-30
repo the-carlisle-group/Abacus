@@ -1,0 +1,19 @@
+ HandleCallbackError←{
+     d←⍵.Document
+     _←DeleteElement d GetElementById'progress-bar'
+     e←⊃0,⍨⌽d GetElementsByClass'DialogBox'
+     _←e SetHidden 0
+     t←1(⎕JSON⍠'Compact' 0)LastError
+     t←(t≠⎕UCS 13)⊆t
+     t←∊t,¨⊂'\n'
+     c←New'pre't
+     c._height←'15rem'
+     c._overflow_y←'auto'
+     p←⎕NS''
+     p.Title←'Unexpected Application Error'
+     p.Subtitle←'We are sorry, but this error or case has not been appropriately handled.'
+     p.MainContent←c
+     p.Buttons←'Close'
+     p.OnClick←''
+     d DialogBox.Show p
+ }

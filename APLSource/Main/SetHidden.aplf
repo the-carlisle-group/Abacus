@@ -1,6 +1,7 @@
  SetHidden←{
      ⍝ ⍺ ←→ Component
      ⍝ ⍵ ←→ Boolean
+     ⍺=0:0
      ⍵:⍺ AddClass'hidden'
      ⍺ RemoveClass'hidden'
  }

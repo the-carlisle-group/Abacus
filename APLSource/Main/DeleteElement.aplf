@@ -1,6 +1,7 @@
  DeleteElement←{
      ⍝ ⍵ ←→ Element
      ⍝ ← ←→ 0
+     ⍵=0:0
      p←⍵.Parent
      p.Content~←⍵
      NoClient ⍵:0

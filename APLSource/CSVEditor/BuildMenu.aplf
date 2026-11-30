@@ -36,6 +36,11 @@
      i←s2 NewItem'Progress bar 3' '' 'OnProgressBar3'
      i←s2 NewItem'Progress bar 4' '' 'OnProgressBar4'
      i←s2 NewItem'Progress bar 5' '' 'OnProgressBar5'
+     i←s2 NewItem'Proceedural Progress bar with error' '' 'OnProgressBar6'
+     i←s2 NewItem'Functional Progress bar with error' '' 'OnProgressBar7'
+
+
+
      i←s NewItem'Tabs' '' 'OnTabs'('Separator' 1)
      s←m NewMenu⊂'View'
      i←s NewItem'Find and Replace...' 'Ctrl+F' 'OnFindAndReplace'('Checked' 1)

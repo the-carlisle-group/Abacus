@@ -1,5 +1,5 @@
  ExecuteCallBack←{
-     567::ShowCallbackError ⍵
+     567::HandleCallbackError ⍵
      ⎕TRAP←CallbackTrap ⍵.Document.Application
      (⍎⍵.CurrentTarget⍎'On',⍵.Event)⍵
  }

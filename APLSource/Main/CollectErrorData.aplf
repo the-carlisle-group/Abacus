@@ -6,16 +6,13 @@
      e.EN←⎕DMX.EN
      e.ENX←⎕DMX.ENX
      e.DM←⎕DMX.DM
-     e.XSI←1↓⎕XSI
-     e.LC←1↓⎕LC ⍝
-     e.SI←1↓⎕SI
-     e.TS←⎕TS
+     e.XSI←1↓⎕XSI,¨{'[',(⍕⍵),']'}¨⎕LC
+     e.TS←⊃'Dddd, DDoo Mmmm YYYY; hh:mm:ss'⎕DT 1 ⎕DT⊂⎕TS
      e.FNAMES←ntbs ⎕FNAMES
      e.NNAMES←ntbs ⎕NNAMES
      e.TNUMS←⎕TNUMS
-     e.HashDotLastError←'.'⎕WG'LastError'
      e.EXCEPTION←{0::'' ⋄ ⍵.ToString}⎕EXCEPTION
      ⍝ Is there a better place to put this?
-     #.Abacus.Main.LastError←e
+     ⎕THIS.LastError←e
      ⎕SIGNAL 567
  }
