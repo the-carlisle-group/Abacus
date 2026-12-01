@@ -9,7 +9,8 @@
      a.OnBeforeClose←''
      a.Trap←0
      a.Dequeue←0
-     a.Runtime←⎕SYSTEM.Executable.Runtime
+     ⍝ a.Runtime←⎕SYSTEM.Executable.Runtime ⍝ Not ready for v21 yet
+     a.Runtime←'Dev'≢3↑3⊃'.'⎕WG'APLVersion'
      a.HTMLRendererProperties←DefaultHRProperties 0
      a
  }
