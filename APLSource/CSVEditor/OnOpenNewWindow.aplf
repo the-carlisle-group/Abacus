@@ -1,0 +1,3 @@
+ OnOpenNewWindow←{
+     #.Abacus.Main.RunUnderRoot'#.Abacus.CSVEditor.RunOnDesktop' 0
+ }

@@ -1,6 +1,7 @@
  RunOnDesktop←{
      ⍝ ⍺ ←→ Dequeue flag
      ⍝ ← ←→ Document
+     ⎕←'My thread:',⍕⎕TID
      ⍺←0 0
      _←##.Main.Init 0
      ⎕THIS.A←##.Main
