@@ -11,6 +11,6 @@
      a.Dequeue←0
      ⍝ a.Runtime←⎕SYSTEM.Executable.Runtime ⍝ Not ready for v21 yet
      a.Runtime←'Dev'≢3↑3⊃'.'⎕WG'APLVersion'
-     a.HTMLRendererProperties←DefaultHRProperties 0
+     a.HTMLRendererProperties←DefaultHRProperties a
      a
  }

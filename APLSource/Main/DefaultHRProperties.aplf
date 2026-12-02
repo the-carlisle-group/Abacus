@@ -3,5 +3,6 @@
      ⍝ Revisit
      p←⊂'Coord' 'RealPixel'
      p,←⊂'Size' 1200 1600
+     p,←⊂'Visible'(~⍵.Runtime)
      p
  }

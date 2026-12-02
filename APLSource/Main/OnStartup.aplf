@@ -3,6 +3,8 @@
      d.Connected←1
      a←d.Application
      _←SetResizeObserver⍨d
+     d.Client.Visible←1
+     _←⎕NQ d.Client'GotFocus'
      0=≢a.OnStart:0
      e←(Event:'Start')
      e.Document←⍵

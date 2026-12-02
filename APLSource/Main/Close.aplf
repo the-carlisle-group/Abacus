@@ -3,7 +3,7 @@
      ⍝ ⍺ ←→ Document
      ⍺←⍵
      _←CloseApp ⍺.Client
-     _←2 ⎕NQ ⍺.Client'Close'
-     _←⍺.⎕EX'Client'
-     0
+     _←2 ⎕NQ ⍺.Client'Close'  ⍝ Could be ⍺.Client.Close
+     _←⍺.⎕EX'Client'          ⍝ Shouldn't need all this
+     Off ⍺
  }

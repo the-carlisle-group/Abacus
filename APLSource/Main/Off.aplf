@@ -1,0 +1,5 @@
+ Off←{
+     ~⍵.Application.Runtime:0
+     0≠≢⎕NL 9.2:0
+     ⎕OFF
+ }
