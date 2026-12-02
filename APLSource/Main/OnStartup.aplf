@@ -8,5 +8,5 @@
      0=≢a.OnStart:0
      e←(Event:'Start')
      e.Document←⍵
-     (⍎a.OnStart)e
+     a.OnStart ExecuteUnderTrap e
  }

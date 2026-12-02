@@ -1,0 +1,7 @@
+ ExecuteUnderTrap←{
+     ⍝ ⍺ ←→ Function
+     ⍝ ⍵ ←→ Right Argument
+     567::HandleCallbackError ⍵
+     ⎕TRAP←CallbackTrap ⍵.Document.Application
+     (⍎⍺)⍵
+ }
