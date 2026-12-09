@@ -1,0 +1,7 @@
+ Ancestors←{
+     ⍝ ⍵ ←→ An element
+     ⍵{
+         0=⍺.Parent:⍵
+         ⍺.Parent ∇ ⍵,⍺.Parent
+     }⍬
+ }

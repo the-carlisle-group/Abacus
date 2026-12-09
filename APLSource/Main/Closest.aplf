@@ -1,0 +1,9 @@
+ Closest←{
+      ⍝ ⍵ ←→ #id
+      ⍝   ←→ .class
+      ⍝   ←→ tag
+     p←Ancestors ⍺
+     '#'=⊃⍵:(p,0)⊃⍨(p ⎕VGET'id')⍳⊂1↓⍵
+     '.'=⊃⍵:(p,0)⊃⍨(p ⎕VGET'class')⍳⊂1↓⍵
+     (p.Tag⍳⊂⍵)⊃p,0
+ }
