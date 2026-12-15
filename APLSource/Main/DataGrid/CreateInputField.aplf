@@ -20,7 +20,7 @@
      i.Oninput←A.FQP'OnInput'
      i.Onblur←A.FQP'OnInputBlur'
      i.Document←⍵.Document
-     _←i ##.AutoComplete.Init(1⊃t.ActiveCell)⊃t.Columns.Options
+     _←i ##.AutoComplete.Init(¯1=⊃t.ActiveCell)⊃((1⊃t.ActiveCell)⊃t.Columns.Options)t.HeaderOptions
      e←A.New'div'
      e.id←'grid-error'  ⍝ CSS
      e.class←'hidden'   ⍝

@@ -26,6 +26,7 @@
          ⍝ Always applicable:
          'FreezeColumns' 0      ⍝ Non negative integer
          'HeaderRowTitles' ''
+         'HeaderOptions' ''
          'HeaderReadOnly' 1
          'CustomColumnInserts'⍬
          'OnKeyDown' ''

@@ -10,8 +10,13 @@
      o←⍺.OptiTable
      h←o.Header
      h.Values←⍉↑a.HeaderValues[q]
+
      h.Cells.style←(t.HeaderRowCount nc)⍴a.HeaderStyle[q]
      h.Cells.class←(t.HeaderRowCount nc)⍴a.HeaderClass[q]
+
+
+
+
      _←{
          0=⊃t.DataSize:0
          t.TableCell≡¯1 ¯1:0

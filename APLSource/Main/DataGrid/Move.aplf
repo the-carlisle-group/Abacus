@@ -4,8 +4,9 @@
      HandleInput ⍺:0
      _←ClearSelection ⍺
      tc←⍺.TableCell
-     0>0⊃⍵:⍺ GoToHeaderRow ⍵
-     ∨/(⍵<0)∨⍵≥⍺.DataSize:0
+     ⍝ 0>0⊃⍵:⍺ GoToHeaderRow ⍵
+     ⍝ ∨/(⍵<0)∨⍵≥⍺.DataSize:0
+     ∨/(⍵<⍺.LowestActiveRow 0)∨⍵≥⍺.DataSize:0
      e←⎕NS''
      e.Event←'CellMove'
      e.Component←⍺.Parent

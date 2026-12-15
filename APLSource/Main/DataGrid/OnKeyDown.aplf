@@ -9,8 +9,9 @@
      p OnKeyDownCustom t:0
      p≡'Escape':Escape t
      (p≡'Enter')∧0=⊃t.DataSize:AppendRow t
+     (p≡'Enter')∧¯1=⊃t.ActiveCell:t Move t.ActiveCell+0 1
+     (p≡'ShiftEnter')∧¯1=⊃t.ActiveCell:t Move t.ActiveCell-0 1
      p≡'Enter':t Move t.ActiveCell+1 0
-
      p≡'ShiftEnter':t Move t.ActiveCell-1 0
      ⍝ DONT DO THIS ... should move to next control
      ⍝ p≡'Tab':t Move t.ActiveCell+0 1
@@ -61,7 +62,7 @@
      p≡'Ctrl+':t.Parent Resize 1⊣t.FontSize←32⌊t.FontSize+2
      p≡'Ctrl-':t.Parent Resize 1⊣t.FontSize←8⌈t.FontSize-2
      (⊂p)∊'Ctrlc' 'CtrlC':t Copy 0
-     t.ReadOnly:0
+     t.ReadOnly∧¯1≠⊃t.ActiveCell:0
      (⊂p)∊'Ctrlx' 'CtrlX':t Cut 0
      (⊂p)∊'Ctrlv' 'CtrlV':t Paste 0
      p≡'Delete':t Delete 0
@@ -70,6 +71,7 @@
      m=1:0
      k≡,' ':ToggleCheckBox t
      (1=≢k)∧(⊃k)∊⎕D,(⊣,⎕C)⎕A:⍵ StartEnterMode t
+     t.ReadOnly:0
      p≡'CtrlInsert':InsertRow t                    ⍝ Broken!
      p≡'F9':InsertRow t
      p≡'CtrlDelete':DeleteRow t

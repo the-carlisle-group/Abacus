@@ -5,8 +5,12 @@
      ⍝ ************************
      s←Rule''
      ⍝ ************************
-     r←s Rule'thead'
+     r←s Rule'thead>tr:first-child'
      r.font_family←'Tahoma'
+     r.font_size←px t.FontSize
+     ⍝ ***************************
+     r←s Rule'thead>tr:nth-child(2)'
+     r.font_family←'APL385 Unicode'
      r.font_size←px t.FontSize
      ⍝ ********************
      r←s Rule'thead'
@@ -19,7 +23,7 @@
      r←s Rule'tbody>tr'
      r.height←px t.RowHeight
      ⍝ *************************************
-     r←s Rule'tbody input'
+     r←s Rule'table input'
      r.font_family←'APL385 Unicode'
      r.font_size←px t.FontSize
      ⍝ ***************************

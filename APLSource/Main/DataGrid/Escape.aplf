@@ -1,8 +1,7 @@
  Escape←{
      t←⍵
      t.CellMode=0:0
-     c←t.BodyCells
-     td←t.TableCell⌷c
+     td←GetTableCell t
      i←td ##.GetElementById'grid-input'
      i.EntryError:HideEntryError i
      _←i A.RemoveAttribute'onblur'

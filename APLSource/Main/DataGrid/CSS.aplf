@@ -29,7 +29,7 @@
      r.height←'100%'
      ⍝ ****************
      r←s Rule'.data-grid-corner'
-     r.background_color←'yellow'
+     r.background_color←'darkgray'
      r.position←'relative'
      ⍝ *************************
      r←s Rule'table'

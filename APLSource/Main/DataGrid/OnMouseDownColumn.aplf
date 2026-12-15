@@ -9,10 +9,10 @@
      t.SelectType←r⊃'Column' 'All'
      t.SelectInProgress←~r
      j←i+r
-     t.TableCell←0,j
-     t.ActiveCell←t TableCell2ActiveCell 0,j
+     t.TableCell←t.LowestActiveRow,j
+     t.ActiveCell←t TableCell2ActiveCell t.TableCell
      n m←t.DataSize-1
      b←r⊃(1⊃t.ActiveCell)m
-     t.Selection←t.ActiveCell(n,b)
+     t.Selection←(0⌈t.ActiveCell)(n,b)
      0⊣Refresh t
  }

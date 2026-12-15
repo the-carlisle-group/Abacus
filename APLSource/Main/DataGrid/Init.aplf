@@ -15,6 +15,7 @@
      t.HeaderRowCount←≢⊃c.HeaderValues
      r.HeaderValues←{⍵↑(⊆t.HeaderRowTitles),⍵⍴⊂''}t.HeaderRowCount
      t.HeaderReadOnly←{⍵↑t.HeaderReadOnly,⍵⍴1}t.HeaderRowCount
+     t.LowestActiveRow←-+/~t.HeaderReadOnly
      ⍝ For now: Total header height....
      t.HeaderHeight←t.HeaderRowCount×3×t.FontSize ⍝ Number of header rows ...
      t.RowHeight←2×t.FontSize

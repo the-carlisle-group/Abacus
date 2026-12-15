@@ -7,7 +7,7 @@
      _←ClearSelection t
      t.SelectInProgress←1
      t.SelectType←'Cell'
-     e.Tag≡'th':t OnMouseDownColumn ⍵
+     (e.Tag≡'th')∧t.LowestActiveRow>⊃e.Index:t OnMouseDownColumn ⍵
      c←t.BodyCells
      i←e.Index
      ¯1=(1⊃i)-t.RowNumbers:t OnMouseDownRow ⍵
@@ -17,7 +17,7 @@
      em.Event←'CellMove'
      em.Component←t.Parent
      em.OldCellIndex←t.ActiveCell
-     lc←t.TableCell⌷c
+     lc←GetTableCell t
      t.TableCell←i
      t.ActiveCell←t TableCell2ActiveCell i
      t.Selection←2⍴⊂t.ActiveCell
