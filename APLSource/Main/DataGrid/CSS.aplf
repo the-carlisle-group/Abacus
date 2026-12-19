@@ -64,7 +64,7 @@
      r.text_align←'right'
      ⍝ ***************************
      r←s Rule'td'
-     r.white_space←'nowrap'
+     r.white_space←'pre'  ⍝ Was no-wrap
      r.overflow←'hidden'
      r.padding←Padding
      r.border←Border

@@ -4,11 +4,7 @@
      t←⍵
      o←t GetContent''
      h←##.RenderOptiTable o
-
-
      h←h,(t.ReadOnly∧0=⊃t.DataSize)/'<div class="nocols">No rows to display</div>'
-
-
      _←t ##.SetProperty'innerHTML'(##.Sanitize h)
      _←RefreshScrollBars t
 

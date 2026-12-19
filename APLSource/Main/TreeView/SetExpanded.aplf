@@ -1,0 +1,12 @@
+ SetExpanded←{
+     ⍝ ⍺ ←→ TreeView
+     ⍝ ⍵ ←→ Expanded vector
+     ⍺.Expanded←⍵
+     li←⍵/⍺ A.GetElementsByTag'li'
+     0=≢li:0
+     ul←li A.GetElementByTag¨⊂'ul'
+     b←li A.GetElementByClass¨⊂'Chevron'
+     _←b A.SetProperty¨⊂'innerHTML'((A.Icons 0).ChevronDown)
+     _←ul A.SetStyle¨⊂'display' 'block'
+     0
+ }
