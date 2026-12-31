@@ -145,6 +145,8 @@
      r.background_size←'auto 80%'
      r.background_repeat←'no-repeat'
      r.background_position←'center'
+
+
      ⍝ *********************************
      r←s Rule'.r'
      r.border←0

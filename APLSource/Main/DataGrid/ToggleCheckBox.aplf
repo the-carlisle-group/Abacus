@@ -3,6 +3,18 @@
      ri ci←t.ActiveCell
      c←ci⊃t.Columns
      'CheckBox'≢c.Type:0
-     _←t SetCellValue~ri⊃c.Value
-     1⊣Refresh t   ⍝ Don't really need to do all this.
+     b←ri⊃c.Value
+     e←()
+     e.Component←t
+     e.Event←'BeforeCellChange'
+     e.CellIndex←t.ActiveCell
+     e.OldValue←b
+     e.NewValue←~b
+     A.FireAbacusEvent e:1
+     c.Value[ri]←e.NewValue ⍝ _←t SetCellValue~b
+     td←GetTableCell t
+     fv←⊃FMT_CheckBox e.NewValue
+     _←td A.SetInnerHTML fv
+     e.Event←'CellChange'
+     A.FireAbacusEvent e
  }

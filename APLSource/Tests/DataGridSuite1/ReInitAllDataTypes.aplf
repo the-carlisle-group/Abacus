@@ -8,6 +8,7 @@
      t.InsertColumns←1
      t.ColumnIndices←⍬
      t.RowMask←1
+     ⍝ t.OnCellChange'OnCellChange'
      c←⎕NS¨15⍴⊂''
      t.Columns←c
      c.Name←'CheckBox' 'Select' 'MultiSelect' 'AutoComplete' 'Char' 'VarChar' 'Integer' 'Decimal1' 'Decimal2' 'Decimal3' 'Float' 'Date' 'FormattedFloat' 'CustomType' 'RGB'
